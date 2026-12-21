@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./.github/no-claude.svg" alt="NO CLAUDE · Personal stance of this fork’s maintainer · License unchanged" width="328">
+</p>
+
 # PowerPointMcp — MCP Server &amp; CLI for Microsoft PowerPoint
 
 [![VS Code Marketplace](https://vsmarketplacebadges.dev/installs-short/sbroenne.powerpoint-mcp.svg?label=VS%20Code%20Installs)](https://marketplace.visualstudio.com/items?itemName=sbroenne.powerpoint-mcp)
